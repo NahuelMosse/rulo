@@ -1,0 +1,13 @@
+{
+  "name": "rulo",
+  "private": true,
+  "scripts": {
+    "start": "python -m http.server 3000 --bind 127.0.0.1 --directory site"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "axe-core": "^4.14.1",
+    "eslint": "^10.17.0"
+  }
+}
