@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rulo, taller de bicicletas en Chacarita</title>
+<meta name="description" content="Puesta a punto para tu bici en Chacarita, Buenos Aires. Reservás por WhatsApp y, si no podés traerla, la pasamos a buscar por tu casa. De lunes a sábado, de 9 a 19.">
+<meta name="theme-color" content="#FD8EA6">
+<meta property="og:url" content="https://nahuelmosse.github.io/rulo/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="¡Buscala, Rulo!">
+<meta property="og:description" content="Taller de bicicletas en Chacarita. Reservás la puesta a punto por WhatsApp y la pasamos a buscar por tu casa.">
+<meta property="og:image" content="https://nahuelmosse.github.io/rulo/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/chango-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/chango.css">
+<link rel="stylesheet" href="assets/fonts/chivo.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BikeStore","name":"Rulo","description":"Taller de bicicletas en Chacarita: puesta a punto con reserva por WhatsApp y retiro a domicilio.","image":"https://nahuelmosse.github.io/rulo/assets/img/og.jpg","address":{"@type":"PostalAddress","addressLocality":"Chacarita, Buenos Aires","addressCountry":"AR"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"19:00"}}
+</script>
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/config.js" defer></script>
+<script src="js/poses.js" defer></script>
+<script src="js/rulo.js" defer></script>
+<script src="js/fetch.js" defer></script>
+<script src="js/booking.js" defer></script>
+<script src="js/page.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#reservar">Ir a reservar</a>
+
+<header class="top">
+  <a class="top__name" href="#inicio"><img src="assets/brand/wordmark.svg" width="104" height="40" alt="Rulo, volver al inicio"></a>
+  <nav class="top__nav" aria-label="Secciones">
+    <a href="#retiro">Retiro</a>
+    <a href="#puesta-a-punto">Puesta a punto</a>
+    <a href="#horarios">Horarios</a>
+  </nav>
+  <p class="status" data-status><span class="status__dot"></span><span data-status-text>Lunes a sábado, de 9 a 19</span></p>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <picture class="hero__photo">
+    <source media="(max-width: 1000px)" srcset="assets/img/hero-tall-941.webp" width="941" height="1672">
+    <img src="assets/img/hero-wide-1672.webp" width="1672" height="941" fetchpriority="high" alt="Un perro negro de rulos trota por la vereda con una rueda de bicicleta en la boca, delante de una pared rosa.">
+  </picture>
+  <h1 class="hero__title"><span class="word"><span>¡Buscala,</span></span> <span class="word"><span>Rulo!</span></span></h1>
+  <div class="hero__say">
+    <p>Puesta a punto para tu bici en Chacarita. Y si no podés traerla, la pasamos a buscar por tu casa.</p>
+    <a class="btn" href="#reservar">Reservar por WhatsApp</a>
+  </div>
+</section>
+
+<section class="fetch" id="retiro" data-fetch aria-labelledby="fetch-title">
+  <div class="fetch__stage">
+    <div class="fetch__text">
+      <h2 class="big" id="fetch-title"><span data-beat>Va,</span> <span data-beat>la busca</span> <span data-beat>y la trae.</span></h2>
+      <ol class="fetch__facts">
+        <li>Nos escribís por WhatsApp con tu barrio y el día que te queda bien.</li>
+        <li>Pasamos por la puerta de tu casa. No hace falta que pedalees hasta acá.</li>
+        <li>En el taller, en Chacarita, le hacemos la puesta a punto.</li>
+      </ol>
+    </div>
+    <div class="fetch__sky" aria-hidden="true">
+      <div class="world" data-world>
+        <img class="world__street" style="--x:0;--w:1774;--h:748" src="assets/street/street-shop.svg" alt="" width="1774" height="748">
+        <img class="world__street" style="--x:1774;--w:758;--h:674" src="assets/street/street-flats.svg" alt="" width="758" height="674">
+        <img class="world__street" style="--x:2532;--w:535;--h:506" src="assets/street/street-house.svg" alt="" width="535" height="506">
+        <svg class="world__cast" viewBox="0 -748 3400 768" data-cast></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="parts" id="puesta-a-punto" aria-labelledby="parts-title">
+  <div class="parts__head">
+    <h2 class="big" id="parts-title">Le huele todo.</h2>
+    <p>La puesta a punto repasa las cinco partes que más sufren en la calle.</p>
+  </div>
+  <ul class="parts__list" data-parts>
+    <li class="part is-on"><button type="button" aria-pressed="true">Frenos</button><p>Pastillas parejas, cable tenso y una frenada que no chilla.</p><img src="assets/img/brake-1122.webp" srcset="assets/img/brake-560.webp 560w, assets/img/brake-1122.webp 1122w" sizes="(max-width: 760px) 78vw, 44vw" width="1122" height="1402" loading="lazy" alt="Freno de llanta de una bicicleta verde, con la pastilla contra el aluminio."></li>
+    <li class="part"><button type="button" aria-pressed="false">Cambios</button><p>Que entren de una, sin saltar y sin quedarse pensando.</p><img src="assets/img/gears-1122.webp" srcset="assets/img/gears-560.webp 560w, assets/img/gears-1122.webp 1122w" sizes="(max-width: 760px) 78vw, 44vw" width="1122" height="1402" loading="lazy" alt="Piñones y cambio trasero con la cadena puesta."></li>
+    <li class="part"><button type="button" aria-pressed="false">Cadena</button><p>Limpia, aceitada y medida, para saber cuánto le queda.</p><img src="assets/img/chain-1122.webp" srcset="assets/img/chain-560.webp 560w, assets/img/chain-1122.webp 1122w" sizes="(max-width: 760px) 78vw, 44vw" width="1122" height="1402" loading="lazy" alt="Plato cromado con la cadena recién aceitada; cuelga una gota."></li>
+    <li class="part"><button type="button" aria-pressed="false">Ruedas</button><p>Centradas rayo por rayo, para que no bailen.</p><img src="assets/img/wheel-1122.webp" srcset="assets/img/wheel-560.webp 560w, assets/img/wheel-1122.webp 1122w" sizes="(max-width: 760px) 78vw, 44vw" width="1122" height="1402" loading="lazy" alt="Una llanta en el centrador, con la llave de rayos puesta."></li>
+    <li class="part"><button type="button" aria-pressed="false">Cubiertas</button><p>Aire a la presión justa y una mirada por si quedó un vidrio.</p><img src="assets/img/tyre-1122.webp" srcset="assets/img/tyre-560.webp 560w, assets/img/tyre-1122.webp 1122w" sizes="(max-width: 760px) 78vw, 44vw" width="1122" height="1402" loading="lazy" alt="Inflador con manómetro en la válvula de una cubierta negra."></li>
+  </ul>
+</section>
+
+<section class="door" aria-labelledby="door-title">
+  <img class="door__photo" src="assets/img/door-1536.webp" srcset="assets/img/door-800.webp 800w, assets/img/door-1536.webp 1536w" sizes="(max-width: 760px) 100vw, 62vw" width="1536" height="1024" loading="lazy" alt="El perro espera sentado frente a la puerta verde de una casa; al lado, una bicicleta verde apoyada en la pared.">
+  <div class="door__say">
+    <h2 class="big" id="door-title">Te toca timbre.</h2>
+    <p>Dejala lista en la puerta y seguí con lo tuyo. La zona y la hora las arreglamos por WhatsApp.</p>
+    <a class="btn" href="#reservar" data-pick="pickup">Que la pase a buscar</a>
+  </div>
+</section>
+
+<section class="book" id="reservar" aria-labelledby="book-title">
+  <h2 class="big" id="book-title" data-book-title>¿Qué día la busca?</h2>
+  <form class="book__form" data-book>
+    <fieldset class="book__how"><legend>Cómo llega la bici</legend>
+      <div class="seg" data-seg>
+        <label><input type="radio" name="how" value="pickup" checked><span>Pasen a buscarla</span></label>
+        <label><input type="radio" name="how" value="drop"><span>La llevo yo</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="book__days"><legend>Día</legend>
+      <div class="run" data-run aria-hidden="true"></div>
+      <div class="days" data-days></div>
+    </fieldset>
+    <div class="book__row">
+      <fieldset><legend>Momento</legend>
+        <div class="seg" data-seg>
+          <label><input type="radio" name="half" value="a la mañana" checked><span>Mañana</span></label>
+          <label><input type="radio" name="half" value="a la tarde"><span>Tarde</span></label>
+        </div>
+      </fieldset>
+      <div class="field" data-barrio-field>
+        <label for="barrio">Tu barrio</label>
+        <input id="barrio" name="barrio" type="text" autocomplete="address-level3" placeholder="Villa Crespo" maxlength="40">
+      </div>
+    </div>
+  </form>
+  <div class="book__send">
+    <div class="note"><p data-note aria-live="polite">Hola Rulo, quiero reservar la puesta a punto de mi bici.</p></div>
+    <svg class="book__dog" viewBox="-10 -300 300 304" aria-hidden="true" data-pose="sit"></svg>
+    <a class="btn btn--wide" href="https://wa.me/?text=Hola%20Rulo%2C%20quiero%20reservar%20la%20puesta%20a%20punto%20de%20mi%20bici." target="_blank" rel="noopener" data-send>Mandar por WhatsApp</a>
+    <p class="small">Se abre WhatsApp con el mensaje escrito. Te confirmamos ahí.</p>
+  </div>
+</section>
+
+<section class="hours" id="horarios" aria-labelledby="hours-title">
+  <img class="hours__photo" src="assets/img/sleep-1536.webp" srcset="assets/img/sleep-800.webp 800w, assets/img/sleep-1536.webp 1536w" sizes="100vw" width="1536" height="1024" loading="lazy" alt="El perro duerme abrazado a una rueda, sobre un piso de madera rosa.">
+  <div class="hours__say">
+    <h2 class="big" id="hours-title"><span>Los domingos,</span> <span>Rulo duerme.</span></h2>
+    <p>Abrimos de lunes a sábado, de 9 a 19, en Chacarita.</p>
+    <ul class="week" data-week>
+      <li><b>Lunes</b><span>9 a 19</span></li>
+      <li><b>Martes</b><span>9 a 19</span></li>
+      <li><b>Miércoles</b><span>9 a 19</span></li>
+      <li><b>Jueves</b><span>9 a 19</span></li>
+      <li><b>Viernes</b><span>9 a 19</span></li>
+      <li><b>Sábado</b><span>9 a 19</span></li>
+      <li><b>Domingo</b><span>Cerrado</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <div class="end__row">
+    <div>
+      <h2 class="mid">¿Y tu bici, cómo anda?</h2>
+      <p>Rulo, taller de bicicletas. Chacarita, Buenos Aires.<br>Lunes a sábado, de 9 a 19.</p>
+    </div>
+    <a class="btn btn--ball" href="#reservar">Reservar por WhatsApp</a>
+  </div>
+  <div class="end__name">
+    <svg class="end__dog" viewBox="-10 -300 300 304" aria-hidden="true" data-pose="sit"></svg>
+    <img class="end__word" src="assets/brand/wordmark-pink.svg" width="796" height="306" alt="Rulo">
+  </div>
+</footer>
+
+<a class="btn follow" href="#reservar" data-follow>Reservar por WhatsApp</a>
+</body>
+</html>

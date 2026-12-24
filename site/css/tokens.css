@@ -1,0 +1,40 @@
+:root {
+  --pink: #FD8EA6;
+  --ink: #1B1214;
+  --green: #123C2F;
+  --ball: #E3F24B;
+  --street: #E9537A;
+  --unsaid: #A32A4C;
+  --white: #FFFFFF;
+  --hint: #6B5A5E;
+
+  --display: "Chango", "Arial Black", sans-serif;
+  --text: "Chivo", system-ui, sans-serif;
+
+  --t-hero: 9.35vw;
+  --t-big: clamp(2.75rem, 6.6vw, 7.5rem);
+  --t-mid: clamp(2rem, 3.4vw, 3.5rem);
+  --t-lead: clamp(1.125rem, 1.5vw, 1.5rem);
+  --t-body: 1.125rem;
+  --t-small: 0.9375rem;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 16px;
+  --s4: 24px;
+  --s5: 40px;
+  --s6: 64px;
+  --s7: 96px;
+  --s8: 144px;
+  --edge: clamp(16px, 2vw, 40px);
+  --radius: 18px;
+  --round: 999px;
+
+  --quick: 160ms;
+  --move: 260ms;
+  --slow: 640ms;
+  --out: cubic-bezier(.22, 1, .36, 1);
+  --back: cubic-bezier(.34, 1.56, .64, 1);
+
+  --wheel: url("../assets/brand/wheel.svg");
+}
